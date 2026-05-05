@@ -1,6 +1,6 @@
 # SeedASRPlugin
 
-A community streaming-transcription plugin for [TypeWhisper](https://github.com/TypeWhisper/typewhisper-mac) that connects to [Volcengine Seed ASR 2.0](https://www.volcengine.com/product/voice-interaction).
+A community streaming-transcription plugin for [TypeWhisper](https://github.com/TypeWhisper/typewhisper-mac) that connects to [Volcengine Seed ASR 2.0](https://console.volcengine.com/ark/region:ark+cn-beijing/model/detail?Id=seedasr-streaming).
 
 - Real-time streaming transcription via custom binary WebSocket protocol
 - Optional boosting tables for domain vocabulary
